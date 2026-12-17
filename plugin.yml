@@ -1,0 +1,13 @@
+name: BansheAnimacja
+version: '${project.version}'
+main: pl.banshels.animacja.BansheAnimacja
+api-version: '1.21'
+description: Postac z animacja machania (/banimacja)
+commands:
+  banimacja:
+    description: Stawia lub usuwa postac z animacja
+    usage: /banimacja <1|delete 1|flip>
+permissions:
+  banshels.animacja:
+    description: Pozwala uzywac /banimacja
+    default: op
